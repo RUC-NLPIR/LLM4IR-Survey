@@ -141,6 +141,7 @@ Please kindly cite our paper if helps your research:
 9. **ListT5: Listwise Reranking with Fusion-in-Decoder Improves Zero-shot Retrieval**, *Yoon et al.*, ACL 2024. \[[Paper](https://aclanthology.org/2024.acl-long.125.pdf)\]
 10. **Q-PEFT: Query-dependent Parameter Efficient Fine-tuning for Text Reranking with Large Language Models**, *Peng et al.*, arXiv 2024. \[[Paper](https://arxiv.org/pdf/2404.04522)\]
 11. **Leveraging Passage Embeddings for Efficient Listwise Reranking with Large Language Models**, *Liu et al.*, arXiv 2024. \[[Paper](https://arxiv.org/pdf/2406.14848)\]
+12. **CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring**, *Lu et al.*, arXiv 2026. \[[Paper](https://arxiv.org/abs/2606.11700)\]
 
 #### Utilizing LLMs as Unsupervised Rerankers
 
